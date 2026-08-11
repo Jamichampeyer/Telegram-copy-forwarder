@@ -1,4 +1,4 @@
-# Telegram Copy Forwarder v1.0.0
+# Telegram Copy Forwarder v1.0
 
 
 An asynchronous, automated Telegram copy-forwarding tool built with modular conditional logic. Designed for architectural flexibility, this utility includes an integrated rate-limiting mechanism that pauses execution after every 50 messages to mitigate risk and prevent operational blocks.
