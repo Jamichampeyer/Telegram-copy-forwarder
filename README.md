@@ -2,12 +2,13 @@
 
 
 An asynchronous, automated Telegram copy-forwarding tool built with modular conditional logic. Designed for architectural flexibility, this utility includes an integrated rate-limiting mechanism that pauses execution after every 50 messages to mitigate risk and prevent operational blocks.
-
+A forwarder tool that have possibility to forward messages from public channels to target channel without any limitations, with high possible speed in output workload.
 
 ### PROJECT STATUS & KNOWN LIMITATIONS
 --
 * **Active Development:** This project is actively maintained. Frequent patches, optimizations, and bug fixes should be expected.
-* **Administrator Privileges:** Currently, the bot requires explicit administrator status in both the source and target channels. This dependency will be streamlined in upcoming releasese, so it's not a final script.
+* **Administrator Privileges:** Currently, the bot requires explicit administrator status in the source (no need in target channel). This dependency will be streamlined in upcoming releasese, so it's not a final script.
+* **there's no multiple target channels option yet in v1.1
 
 
 ### SETUP INSTRUCTIONS
