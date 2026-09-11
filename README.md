@@ -1,6 +1,8 @@
 # Telegram Copy Forwarder v1.0
 
 
+SECURITY WARNING ! THIS IS A PERSONAL AUTOMATED TASK CONFIGURED DO NOT USE IT FOR SHARING YOUR TOKENS OR API OR API ID AND ANY ID'S TO OTHERS  !!
+
 An asynchronous, automated Telegram copy-forwarding tool built with modular conditional logic. Designed for architectural flexibility, this utility includes an integrated rate-limiting mechanism that pauses execution after every 50 messages to mitigate risk and prevent operational blocks.
 A forwarder tool that have possibility to forward messages from public channels to target channel without any limitations, with high possible speed in output workload.
 
